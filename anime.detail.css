@@ -1,0 +1,183 @@
+
+body {
+  background-color: #0c0c2c;
+
+}
+
+p {
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+.btn-outline-danger {
+  border-radius: 5px;
+}
+
+.btn-danger {
+  border-radius: 5px;
+}
+
+.card img {
+    border-radius: 10px;
+    width: 70%;
+    margin-left: 30%;
+}
+.bg{
+color: #0c0c2c;
+}
+
+.fas {
+  margin-right: 5px;
+}
+.h{
+    height: 10%;
+}
+.d{
+  margin-left: 10%;
+}
+
+
+
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.review-avatar {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border: 2px solid #fff;
+}
+
+.review-content {
+  background-color: #1a1d3a;
+  width: 100%;
+}
+
+    .anime-card {
+      position: relative;
+      background-color: #141c3a;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 20px;
+    }
+
+    .anime-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    .badge-ep {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background-color: #ff4d4d;
+      color: white;
+      font-size: 13px;
+      padding: 3px 8px;
+      border-radius: 5px;
+    }
+
+    .view-count {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background-color: #1f1f1f;
+      color: white;
+      font-size: 13px;
+      padding: 3px 8px;
+      border-radius: 5px;
+    }
+
+    .anime-title {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.9), rgba(0,0,0,0));
+      color: white;
+      padding: 10px;
+      font-size: 15px;
+      font-weight: 500;
+    }
+  
+    .gh{
+margin-top: -20%;
+    }
+
+    .modal-content {
+      background-color: black;
+      border: none;
+      box-shadow: none;
+    }
+
+    .modal-body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    .search-input {
+      background: black;
+      border: none;
+      border-bottom: 1px solid #999;
+      color: #fff;
+      font-size: 2rem;
+      text-align: start;
+      outline: none;
+      width: 80%;
+    }
+
+    .search-input::placeholder {
+      color: #aaa;
+    }
+
+    .btn-close-custom {
+      position: absolute;
+      top: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      padding: 10px;
+    }
+    .mu{
+      margin-top: 90%;
+    }
+    .mi{
+      margin-top: 90%;
+      margin-right: 52%;
+    }
+        /* footer start */
+
+    .footer {
+  background-color: #05041a; /* deep navy background */
+}
+
+.logo-text {
+  font-size: 28px;
+}
+
+.scroll-top {
+  transform: translateY(-50%);
+  z-index: 999;
+}
+.container-fluild{
+  background-color: black;
+}
+
+.fjg{
+  background-color: black;
+}
+.bg{
+  background-color: black;
+}
+
+    /* footer end */
+
+

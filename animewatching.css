@@ -1,0 +1,124 @@
+ body {
+      background-color: #0b0b2a;
+      color: white;
+    }
+
+    .section-title {
+      font-weight: bold;
+      font-size: 1.5rem;
+      position: relative;
+      display: inline-block;
+      padding-left: 25px;
+    }
+
+    .section-title::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 6px;
+      width: 5px;
+      height: 25px;
+      background-color: red;
+    }
+
+    .ep-button {
+      background-color: #3d3d57;
+      border: none;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 6px;
+      font-size: 1rem;
+      margin: 10px;
+      transition: 0.3s ease;
+    }
+
+    .ep-button:hover {
+      background-color: #565674;
+    }
+    .bg{
+        background-color: black;
+    }
+    .ui{
+        font-size: 200%;
+    }
+
+    .review-avatar {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border: 2px solid #fff;
+}
+
+.review-content {
+  background-color: #1a1d3a;
+  width: 100%;
+}
+
+.modal-content {
+      background-color: black;
+      border: none;
+      box-shadow: none;
+    }
+
+    .modal-body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    .search-input {
+      background: black;
+      border: none;
+      border-bottom: 1px solid #999;
+      color: #fff;
+      font-size: 2rem;
+      text-align: start;
+      outline: none;
+      width: 80%;
+    }
+
+    .search-input::placeholder {
+      color: #aaa;
+    }
+
+    .btn-close-custom {
+      position: absolute;
+      top: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      padding: 10px;
+    }
+
+
+  /* footer start */
+
+    .footer {
+  background-color: #05041a; /* deep navy background */
+}
+
+.logo-text {
+  font-size: 28px;
+}
+
+.scroll-top {
+  transform: translateY(-50%);
+  z-index: 999;
+}
+.container-fluild{
+  background-color: black;
+}
+
+.fjg{
+  background-color: black;
+}
+.bg{
+  background-color: black;
+}
+
+    /* footer end */
+
+
